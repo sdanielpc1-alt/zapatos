@@ -1,0 +1,6 @@
+{
+  "name": "KICKVAULT - Urban Footwear & Sneaker Store",
+  "description": "Tienda e-commerce de moda urbana y calzado deportivo premium (Nike, Adidas, Jordan, Puma) con diseño responsive, filtros de marca, carrito de compras y modo Wireframe/Figma Design System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
